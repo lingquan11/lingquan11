@@ -1,0 +1,44 @@
+name: 每日更新主页动画
+
+on:
+  # 每天北京时间 08:00 自动更新
+  schedule:
+    - cron: "0 0 * * *"
+  # 允许在 Actions 页面手动运行
+  workflow_dispatch:
+  # 改了 main 分支也顺手更新
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: 贪吃蛇吃贡献格
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: 贡献示波器
+        run: python3 scripts/scope.py --user "${{ github.repository_owner }}" --days 90 --out dist/scope.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # 两张图一起推到 output 分支（分开推会互相覆盖）
+      - name: 推到 output 分支
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
