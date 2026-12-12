@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-labelledby="t">
+<title id="t">lingquan11 最近 90 天的每日贡献，画成示波器波形</title>
+<defs>
+<filter id="glow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="2.6"/></filter>
+<linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#5dffa0" stop-opacity="0"/><stop offset="1" stop-color="#5dffa0" stop-opacity="0.16"/></linearGradient>
+<clipPath id="scr"><rect x="24" y="50" width="812" height="194"/></clipPath>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace}.cjk{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0.75" y="0.75" width="858.5" height="298.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="24" y="16" width="40" height="20" rx="4" fill="#5dffa0"/><text x="44" y="30.5" text-anchor="middle" font-size="12" font-weight="700" fill="#04110a">CH1</text>
+<text x="76" y="31" font-size="12.5" fill="#b9f5d0">lingquan11</text><text x="162.0" y="31" class="cjk" font-size="12.5" fill="#8b949e">每日贡献 · 最近 90 天</text>
+<text x="560" y="31" font-size="12" fill="#8b949e">20/div</text><text x="630" y="31" font-size="12" fill="#8b949e">9d/div</text>
+<circle cx="730" cy="26.5" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;.3;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="739" y="31" font-size="12" font-weight="700" fill="#3fb950">RUN</text><text x="836" y="31" text-anchor="end" font-size="12" fill="#8b949e">Trig AUTO</text>
+<rect x="24" y="50" width="812" height="194" rx="4" fill="#04110a"/>
+<line x1="105.2" y1="50" x2="105.2" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="186.4" y1="50" x2="186.4" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="267.6" y1="50" x2="267.6" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="348.8" y1="50" x2="348.8" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="430.0" y1="50" x2="430.0" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="511.2" y1="50" x2="511.2" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="592.4" y1="50" x2="592.4" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="673.6" y1="50" x2="673.6" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="754.8" y1="50" x2="754.8" y2="244" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="74.2" x2="836" y2="74.2" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="98.5" x2="836" y2="98.5" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="122.8" x2="836" y2="122.8" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="147.0" x2="836" y2="147.0" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="171.2" x2="836" y2="171.2" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="195.5" x2="836" y2="195.5" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="24" y1="219.8" x2="836" y2="219.8" stroke="#1d3b2a" stroke-dasharray="1 4"/>
+<line x1="430.0" y1="50" x2="430.0" y2="244" stroke="#2c5a40"/><line x1="24" y1="147.0" x2="836" y2="147.0" stroke="#2c5a40"/>
+<line x1="24.0" y1="144.0" x2="24.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="40.2" y1="144.0" x2="40.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="56.5" y1="144.0" x2="56.5" y2="150.0" stroke="#2c5a40"/>
+<line x1="72.7" y1="144.0" x2="72.7" y2="150.0" stroke="#2c5a40"/>
+<line x1="89.0" y1="144.0" x2="89.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="105.2" y1="144.0" x2="105.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="121.4" y1="144.0" x2="121.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="137.7" y1="144.0" x2="137.7" y2="150.0" stroke="#2c5a40"/>
+<line x1="153.9" y1="144.0" x2="153.9" y2="150.0" stroke="#2c5a40"/>
+<line x1="170.2" y1="144.0" x2="170.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="186.4" y1="144.0" x2="186.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="202.6" y1="144.0" x2="202.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="218.9" y1="144.0" x2="218.9" y2="150.0" stroke="#2c5a40"/>
+<line x1="235.1" y1="144.0" x2="235.1" y2="150.0" stroke="#2c5a40"/>
+<line x1="251.4" y1="144.0" x2="251.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="267.6" y1="144.0" x2="267.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="283.8" y1="144.0" x2="283.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="300.1" y1="144.0" x2="300.1" y2="150.0" stroke="#2c5a40"/>
+<line x1="316.3" y1="144.0" x2="316.3" y2="150.0" stroke="#2c5a40"/>
+<line x1="332.6" y1="144.0" x2="332.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="348.8" y1="144.0" x2="348.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="365.0" y1="144.0" x2="365.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="381.3" y1="144.0" x2="381.3" y2="150.0" stroke="#2c5a40"/>
+<line x1="397.5" y1="144.0" x2="397.5" y2="150.0" stroke="#2c5a40"/>
+<line x1="413.8" y1="144.0" x2="413.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="430.0" y1="144.0" x2="430.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="446.2" y1="144.0" x2="446.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="462.5" y1="144.0" x2="462.5" y2="150.0" stroke="#2c5a40"/>
+<line x1="478.7" y1="144.0" x2="478.7" y2="150.0" stroke="#2c5a40"/>
+<line x1="495.0" y1="144.0" x2="495.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="511.2" y1="144.0" x2="511.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="527.4" y1="144.0" x2="527.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="543.7" y1="144.0" x2="543.7" y2="150.0" stroke="#2c5a40"/>
+<line x1="559.9" y1="144.0" x2="559.9" y2="150.0" stroke="#2c5a40"/>
+<line x1="576.2" y1="144.0" x2="576.2" y2="150.0" stroke="#2c5a40"/>
+<line x1="592.4" y1="144.0" x2="592.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="608.6" y1="144.0" x2="608.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="624.9" y1="144.0" x2="624.9" y2="150.0" stroke="#2c5a40"/>
+<line x1="641.1" y1="144.0" x2="641.1" y2="150.0" stroke="#2c5a40"/>
+<line x1="657.4" y1="144.0" x2="657.4" y2="150.0" stroke="#2c5a40"/>
+<line x1="673.6" y1="144.0" x2="673.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="689.8" y1="144.0" x2="689.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="706.1" y1="144.0" x2="706.1" y2="150.0" stroke="#2c5a40"/>
+<line x1="722.3" y1="144.0" x2="722.3" y2="150.0" stroke="#2c5a40"/>
+<line x1="738.6" y1="144.0" x2="738.6" y2="150.0" stroke="#2c5a40"/>
+<line x1="754.8" y1="144.0" x2="754.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="771.0" y1="144.0" x2="771.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="787.3" y1="144.0" x2="787.3" y2="150.0" stroke="#2c5a40"/>
+<line x1="803.5" y1="144.0" x2="803.5" y2="150.0" stroke="#2c5a40"/>
+<line x1="819.8" y1="144.0" x2="819.8" y2="150.0" stroke="#2c5a40"/>
+<line x1="836.0" y1="144.0" x2="836.0" y2="150.0" stroke="#2c5a40"/>
+<line x1="427.0" y1="50.0" x2="433.0" y2="50.0" stroke="#2c5a40"/>
+<line x1="427.0" y1="54.9" x2="433.0" y2="54.9" stroke="#2c5a40"/>
+<line x1="427.0" y1="59.7" x2="433.0" y2="59.7" stroke="#2c5a40"/>
+<line x1="427.0" y1="64.5" x2="433.0" y2="64.5" stroke="#2c5a40"/>
+<line x1="427.0" y1="69.4" x2="433.0" y2="69.4" stroke="#2c5a40"/>
+<line x1="427.0" y1="74.2" x2="433.0" y2="74.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="79.1" x2="433.0" y2="79.1" stroke="#2c5a40"/>
+<line x1="427.0" y1="84.0" x2="433.0" y2="84.0" stroke="#2c5a40"/>
+<line x1="427.0" y1="88.8" x2="433.0" y2="88.8" stroke="#2c5a40"/>
+<line x1="427.0" y1="93.7" x2="433.0" y2="93.7" stroke="#2c5a40"/>
+<line x1="427.0" y1="98.5" x2="433.0" y2="98.5" stroke="#2c5a40"/>
+<line x1="427.0" y1="103.3" x2="433.0" y2="103.3" stroke="#2c5a40"/>
+<line x1="427.0" y1="108.2" x2="433.0" y2="108.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="113.0" x2="433.0" y2="113.0" stroke="#2c5a40"/>
+<line x1="427.0" y1="117.9" x2="433.0" y2="117.9" stroke="#2c5a40"/>
+<line x1="427.0" y1="122.8" x2="433.0" y2="122.8" stroke="#2c5a40"/>
+<line x1="427.0" y1="127.6" x2="433.0" y2="127.6" stroke="#2c5a40"/>
+<line x1="427.0" y1="132.4" x2="433.0" y2="132.4" stroke="#2c5a40"/>
+<line x1="427.0" y1="137.3" x2="433.0" y2="137.3" stroke="#2c5a40"/>
+<line x1="427.0" y1="142.2" x2="433.0" y2="142.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="147.0" x2="433.0" y2="147.0" stroke="#2c5a40"/>
+<line x1="427.0" y1="151.8" x2="433.0" y2="151.8" stroke="#2c5a40"/>
+<line x1="427.0" y1="156.7" x2="433.0" y2="156.7" stroke="#2c5a40"/>
+<line x1="427.0" y1="161.6" x2="433.0" y2="161.6" stroke="#2c5a40"/>
+<line x1="427.0" y1="166.4" x2="433.0" y2="166.4" stroke="#2c5a40"/>
+<line x1="427.0" y1="171.2" x2="433.0" y2="171.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="176.1" x2="433.0" y2="176.1" stroke="#2c5a40"/>
+<line x1="427.0" y1="180.9" x2="433.0" y2="180.9" stroke="#2c5a40"/>
+<line x1="427.0" y1="185.8" x2="433.0" y2="185.8" stroke="#2c5a40"/>
+<line x1="427.0" y1="190.7" x2="433.0" y2="190.7" stroke="#2c5a40"/>
+<line x1="427.0" y1="195.5" x2="433.0" y2="195.5" stroke="#2c5a40"/>
+<line x1="427.0" y1="200.3" x2="433.0" y2="200.3" stroke="#2c5a40"/>
+<line x1="427.0" y1="205.2" x2="433.0" y2="205.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="210.1" x2="433.0" y2="210.1" stroke="#2c5a40"/>
+<line x1="427.0" y1="214.9" x2="433.0" y2="214.9" stroke="#2c5a40"/>
+<line x1="427.0" y1="219.8" x2="433.0" y2="219.8" stroke="#2c5a40"/>
+<line x1="427.0" y1="224.6" x2="433.0" y2="224.6" stroke="#2c5a40"/>
+<line x1="427.0" y1="229.4" x2="433.0" y2="229.4" stroke="#2c5a40"/>
+<line x1="427.0" y1="234.3" x2="433.0" y2="234.3" stroke="#2c5a40"/>
+<line x1="427.0" y1="239.2" x2="433.0" y2="239.2" stroke="#2c5a40"/>
+<line x1="427.0" y1="244.0" x2="433.0" y2="244.0" stroke="#2c5a40"/>
+<line x1="179.1" y1="230" x2="179.1" y2="244" stroke="#5f8a73" stroke-opacity=".6"/><text x="183.1" y="239" font-size="10" fill="#5f8a73">26-10</text>
+<line x1="461.9" y1="230" x2="461.9" y2="244" stroke="#5f8a73" stroke-opacity=".6"/><text x="465.9" y="239" font-size="10" fill="#5f8a73">26-11</text>
+<line x1="735.6" y1="230" x2="735.6" y2="244" stroke="#5f8a73" stroke-opacity=".6"/><text x="739.6" y="239" font-size="10" fill="#5f8a73">26-12</text>
+<path d="M14 239 l8 5 l-8 5 z" fill="#5dffa0"/><text x="15" y="247" font-size="7" font-weight="700" fill="#04110a">1</text>
+<g clip-path="url(#scr)">
+<polyline points="24.0,244.0 33.1,244.0 42.2,244.0 51.4,244.0 60.5,244.0 69.6,244.0 78.7,244.0 87.9,244.0 97.0,244.0 106.1,244.0 115.2,244.0 124.4,244.0 133.5,244.0 142.6,244.0 151.7,244.0 160.9,244.0 170.0,244.0 179.1,244.0 188.2,244.0 197.3,244.0 206.5,244.0 215.6,244.0 224.7,244.0 233.8,244.0 243.0,244.0 252.1,244.0 261.2,244.0 270.3,244.0 279.5,244.0 288.6,244.0 297.7,244.0 306.8,244.0 316.0,244.0 325.1,244.0 334.2,244.0 343.3,244.0 352.4,244.0 361.6,244.0 370.7,227.0 379.8,231.9 388.9,244.0 398.1,240.4 407.2,208.8 416.3,234.3 425.4,244.0 434.6,216.1 443.7,223.4 452.8,227.0 461.9,234.3 471.1,210.1 480.2,224.6 489.3,244.0 498.4,244.0 507.6,241.6 516.7,242.8 525.8,221.0 534.9,244.0 544.0,244.0 553.2,240.4 562.3,240.4 571.4,244.0 580.5,236.7 589.7,236.7 598.8,223.4 607.9,218.5 617.0,244.0 626.2,244.0 635.3,244.0 644.4,237.9 653.5,229.4 662.7,188.2 671.8,207.6 680.9,207.6 690.0,242.8 699.1,242.8 708.3,235.5 717.4,244.0 726.5,244.0 735.6,244.0 744.8,233.1 753.9,236.7 763.0,234.3 772.1,244.0 781.3,241.6 790.4,234.3 799.5,223.4 808.6,237.9 817.8,156.7 826.9,212.5 836.0,229.4" fill="none" stroke="#5dffa0" stroke-width="6" stroke-opacity="0.35" stroke-linejoin="round" filter="url(#glow)" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.6s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/></polyline>
+<polyline points="24.0,244.0 33.1,244.0 42.2,244.0 51.4,244.0 60.5,244.0 69.6,244.0 78.7,244.0 87.9,244.0 97.0,244.0 106.1,244.0 115.2,244.0 124.4,244.0 133.5,244.0 142.6,244.0 151.7,244.0 160.9,244.0 170.0,244.0 179.1,244.0 188.2,244.0 197.3,244.0 206.5,244.0 215.6,244.0 224.7,244.0 233.8,244.0 243.0,244.0 252.1,244.0 261.2,244.0 270.3,244.0 279.5,244.0 288.6,244.0 297.7,244.0 306.8,244.0 316.0,244.0 325.1,244.0 334.2,244.0 343.3,244.0 352.4,244.0 361.6,244.0 370.7,227.0 379.8,231.9 388.9,244.0 398.1,240.4 407.2,208.8 416.3,234.3 425.4,244.0 434.6,216.1 443.7,223.4 452.8,227.0 461.9,234.3 471.1,210.1 480.2,224.6 489.3,244.0 498.4,244.0 507.6,241.6 516.7,242.8 525.8,221.0 534.9,244.0 544.0,244.0 553.2,240.4 562.3,240.4 571.4,244.0 580.5,236.7 589.7,236.7 598.8,223.4 607.9,218.5 617.0,244.0 626.2,244.0 635.3,244.0 644.4,237.9 653.5,229.4 662.7,188.2 671.8,207.6 680.9,207.6 690.0,242.8 699.1,242.8 708.3,235.5 717.4,244.0 726.5,244.0 735.6,244.0 744.8,233.1 753.9,236.7 763.0,234.3 772.1,244.0 781.3,241.6 790.4,234.3 799.5,223.4 808.6,237.9 817.8,156.7 826.9,212.5 836.0,229.4" fill="none" stroke="#5dffa0" stroke-width="1.8" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.6s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/></polyline>
+<rect x="-36" y="50" width="60" height="194" fill="url(#scan)"><animateTransform attributeName="transform" type="translate" from="0 0" to="872 0" dur="4s" begin="2.8s" repeatCount="indefinite"/></rect>
+</g>
+<circle cx="836.0" cy="229.4" r="3.2" fill="#5dffa0" opacity="0"><animate attributeName="opacity" values="0;1;.35;1" keyTimes="0;.1;.55;1" dur="1.4s" begin="2.8s" repeatCount="indefinite"/></circle>
+<line x1="24" y1="156.7" x2="836" y2="156.7" stroke="#f2cc60" stroke-opacity=".55" stroke-dasharray="6 4"/><text x="830" y="151.7" text-anchor="end" font-size="10.5" fill="#f2cc60">Vmax</text>
+<rect x="24" y="254" width="178" height="34" rx="5" fill="#0d1117" stroke="#30363d"/><text x="34" y="275.5" font-size="11.5" fill="#8b949e">Σ</text><text x="76" y="276" font-size="14" font-weight="700" fill="#b9f5d0">545</text><text x="194" y="275.5" text-anchor="end" class="cjk" font-size="10.5" fill="#5f8a73">合计</text>
+<rect x="210" y="254" width="178" height="34" rx="5" fill="#0d1117" stroke="#30363d"/><text x="220" y="275.5" font-size="11.5" fill="#8b949e">Vmax</text><text x="262" y="276" font-size="14" font-weight="700" fill="#b9f5d0">72</text><text x="380" y="275.5" text-anchor="end" class="cjk" font-size="10.5" fill="#5f8a73">峰值 12/10</text>
+<rect x="396" y="254" width="178" height="34" rx="5" fill="#0d1117" stroke="#30363d"/><text x="406" y="275.5" font-size="11.5" fill="#8b949e">Vavg</text><text x="448" y="276" font-size="14" font-weight="700" fill="#b9f5d0">6.06</text><text x="566" y="275.5" text-anchor="end" class="cjk" font-size="10.5" fill="#5f8a73">日均</text>
+<rect x="582" y="254" width="178" height="34" rx="5" fill="#0d1117" stroke="#30363d"/><text x="592" y="275.5" font-size="11.5" fill="#8b949e">Duty</text><text x="634" y="276" font-size="14" font-weight="700" fill="#b9f5d0">42%</text><text x="752" y="275.5" text-anchor="end" class="cjk" font-size="10.5" fill="#5f8a73">有提交的天数占比</text>
+<text x="836" y="269" text-anchor="end" class="cjk" font-size="10.5" fill="#5f8a73">每天自动更新</text><text x="836" y="284" text-anchor="end" font-size="10.5" fill="#5f8a73">2026-12-12</text>
+</svg>
