@@ -24,7 +24,7 @@ __global__ void lingquan11() {
         case 0: grip();       break;  // RoboMaster Team 3SE · Electrical Control · 7-DOF robotic gripper
         case 1: link();       break;  // IF.Linker Tech Dept · seuwiki / experience-sharing library
         case 2: accelerate(); break;  // AI Infra · CUDA kernel optimization
-        case 3: contribute(); break;  // upstream open-source contributions · llama.cpp / vLLM / CuPy / FlagGems
+        case 3: contribute(); break;  // upstream open-source contributions · cccl / SGLang / vLLM / llama.cpp
         case 4: incubate();   break;  // gated plasticity · a research idea still incubating
     }
 }
@@ -34,6 +34,23 @@ int main() {
     cudaDeviceSynchronize();  // it only counts when it's reproducible and publicly verifiable
 }
 ```
+
+### Open Source (as of 2026-12-15)
+
+**Merged upstream PRs**
+
+- [NVIDIA/cccl #13180](https://github.com/NVIDIA/cccl/pull/13180) — merged
+- [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264) — merged
+
+Contributor to NVIDIA/cccl and sgl-project/sglang by merged PRs.
+
+**Open upstream PRs (22, under review)**
+
+vLLM ×7 · FlashInfer ×3 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · llama.cpp ×1 · CuPy ×1 · FlagGems ×1 · TVM-TIRx ×1 · gRPC ×1 · Triton ×1 · DeepSpeed ×1 · JAX ×1
+
+**Peer review**
+
+Reviewed 30+ upstream PRs across vLLM, SGLang, PyTorch, llama.cpp, CUTLASS, FlashAttention and cccl; authors revised their PRs in about 19 cases, and cccl #13250 was merged after review.
 
 ### Toolbox
 
@@ -100,7 +117,7 @@ __global__ void lingquan11() {
         case 0: grip();       break;  // RoboMaster 3SE 战队 · 电控组 · 7 自由度机械夹爪
         case 1: link();       break;  // IF.Linker 技术部 · seuwiki / 经验分享库
         case 2: accelerate(); break;  // AI Infra · CUDA 核函数优化
-        case 3: contribute(); break;  // 上游开源贡献 · llama.cpp / vLLM / CuPy / FlagGems
+        case 3: contribute(); break;  // 上游开源贡献 · cccl / SGLang / vLLM / llama.cpp
         case 4: incubate();   break;  // 门控可塑性 · 一个还在孵化中的研究想法
     }
 }
@@ -110,6 +127,23 @@ int main() {
     cudaDeviceSynchronize();  // 能复现、能公开验证，才算数
 }
 ```
+
+### 开源贡献（截至2026-12-15）
+
+**已合并的上游PR**
+
+- [NVIDIA/cccl #13180](https://github.com/NVIDIA/cccl/pull/13180)——已合并
+- [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264)——已合并
+
+按已合并PR计，为NVIDIA/cccl与sgl-project/sglang的contributor（贡献者）。
+
+**在审的上游PR（22单，open）**
+
+vLLM×7 · FlashInfer×3 · NVIDIA/cccl×2 · ONNX Runtime×2 · llama.cpp×1 · CuPy×1 · FlagGems×1 · TVM-TIRx×1 · gRPC×1 · Triton×1 · DeepSpeed×1 · JAX×1
+
+**评审他人PR**
+
+在vLLM、SGLang、PyTorch、llama.cpp、CUTLASS、FlashAttention、cccl等仓评审30+个上游PR；约19个作者按评审修改了代码，其中cccl #13250已在评审后合并。
 
 ### 工具箱
 
