@@ -11,9 +11,9 @@
 - [deepspeedai/DeepSpeed #9303](https://github.com/deepspeedai/DeepSpeed/pull/9303): widen Triton `layer_norm` row offsets to `int64` to prevent `int32` pointer overflow
 - [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264): validate packaged file completeness before symlinking the shared FlashInfer JIT source cache
 
-**Open upstream PRs (32 under review)**
+**Open upstream PRs (35 under review)**
 
-vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×1 · Apache TVM ×1 · TVM-TIRx ×1 · TileLang ×1 · DeepSpeed ×1 · OpenXLA/XLA ×1 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1
+vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · TVM-TIRx ×1 · TileLang ×1 · DeepSpeed ×1 · OpenXLA/XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
 
 FlashInfer [#10790](https://github.com/flashinfer-ai/flashinfer/pull/10790) and [#10818](https://github.com/flashinfer-ai/flashinfer/pull/10818) are maintainer-approved and awaiting merge.
 
