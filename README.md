@@ -13,15 +13,15 @@
 
 Contributor to NVIDIA/cccl, sgl-project/sglang, jax-ml/jax and deepspeedai/DeepSpeed by merged PRs.
 
-**Open upstream PRs (31, under review)**
+**Open upstream PRs (32, under review)**
 
-vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · llama.cpp ×1 · CuPy ×1 · TVM ×1 · TVM-TIRx ×1 · gRPC ×1 · Triton ×1 · DeepSpeed ×1 · TensorRT-LLM ×1 · TileLang ×1 · Megatron-LM ×1 · OpenVINO ×1
+vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · llama.cpp ×1 · CuPy ×1 · TVM ×1 · TVM-TIRx ×1 · gRPC ×1 · Triton ×1 · DeepSpeed ×1 · TensorRT-LLM ×1 · TileLang ×1 · Megatron-LM ×1 · OpenVINO ×1 · XLA ×1
 
 FlashInfer [#10790](https://github.com/flashinfer-ai/flashinfer/pull/10790) and [#10818](https://github.com/flashinfer-ai/flashinfer/pull/10818) are approved by a maintainer and awaiting merge.
 
 **Peer review**
 
-Reviewed 49 upstream PRs across vLLM, SGLang, PyTorch, llama.cpp, CUTLASS, FlashAttention, cccl, XLA, Mooncake and other AI infrastructure projects.
+Reviewed 50 upstream PRs across vLLM, SGLang, PyTorch, llama.cpp, CUTLASS, FlashAttention, cccl, XLA, Mooncake and other AI infrastructure projects.
 
 ### A Snake Eating My Contribution Graph 🐍
 
