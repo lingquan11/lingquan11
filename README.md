@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2600&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&height=44&lines=AI+Infra+%C2%B7+CUDA+Kernel+Optimization;Open+Source+%C2%B7+NVIDIA%2Fcccl+%2F+SGLang+%2F+JAX+%2F+DeepSpeed;RoboMaster+3SE+%C2%B7+Embedded+Control;Gated+Plasticity+%C2%B7+Research+in+Progress" alt="AI Infra · CUDA Kernel Optimization / Open Source · NVIDIA/cccl / SGLang / JAX / DeepSpeed / RoboMaster 3SE · Embedded Control / Gated Plasticity · Research in Progress" />
 </p>
 
-### Open Source (as of 2026-12-16)
+### Open Source (as of 2026-12-18)
 
 **Merged upstream PRs**
 
@@ -10,18 +10,20 @@
 - [jax-ml/jax #43471](https://github.com/jax-ml/jax/pull/43471): replace `float32` histogram with `jnp.bincount` in Megablox grouped matmul tile scheduling
 - [deepspeedai/DeepSpeed #9303](https://github.com/deepspeedai/DeepSpeed/pull/9303): widen Triton `layer_norm` row offsets to `int64` to prevent `int32` pointer overflow
 - [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264): validate packaged file completeness before symlinking the shared FlashInfer JIT source cache
+- [deepspeedai/DeepSpeed #9312](https://github.com/deepspeedai/DeepSpeed/pull/9312): fix AutoTP fake output strides for non-contiguous inputs
 
-**Open upstream PRs (35 under review)**
+**Open upstream PRs (34 under review)**
 
-vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · TVM-TIRx ×1 · TileLang ×1 · DeepSpeed ×1 · OpenXLA/XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
+vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
 
 FlashInfer [#10790](https://github.com/flashinfer-ai/flashinfer/pull/10790) and [#10818](https://github.com/flashinfer-ai/flashinfer/pull/10818) are maintainer-approved and awaiting merge.
 
 **Peer review**
 
-Reviewed 50 upstream PRs across vLLM, SGLang, PyTorch, llama.cpp, CUTLASS, FlashAttention, NVIDIA/cccl, OpenXLA/XLA, and Mooncake.
+Reviewed 50 upstream PRs across vLLM, SGLang, PyTorch, llama.cpp, CUTLASS, FlashAttention, NVIDIA/cccl, DeepSpeed, and more, focusing on correctness, kernel safety, and benchmark validity.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lingquan11/lingquan11/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/lingquan11/lingquan11/output/github-snake.svg" alt="GitHub contribution graph snake animation" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lingquan11/lingquan11/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/lingquan11/lingquan11/output/github-snake.svg" alt="GitHub contribution snake animation" />
 </picture>
