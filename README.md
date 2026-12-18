@@ -11,6 +11,7 @@
 - [deepspeedai/DeepSpeed #9303](https://github.com/deepspeedai/DeepSpeed/pull/9303): widen Triton `layer_norm` row offsets to `int64` to prevent `int32` pointer overflow
 - [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264): validate packaged file completeness before symlinking the shared FlashInfer JIT source cache
 - [deepspeedai/DeepSpeed #9312](https://github.com/deepspeedai/DeepSpeed/pull/9312): fix AutoTP fake output strides for non-contiguous inputs
+- [openxla/xla #55641](https://github.com/openxla/xla/pull/55641): return nullopt for non-byte-aligned sub-byte dynamic slices in XLA:GPU
 
 **Open upstream PRs (34 under review)**
 
