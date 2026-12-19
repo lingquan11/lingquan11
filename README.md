@@ -12,12 +12,13 @@
 - [sgl-project/sglang #57264](https://github.com/sgl-project/sglang/pull/57264): validate packaged file completeness before symlinking the shared FlashInfer JIT source cache
 - [deepspeedai/DeepSpeed #9312](https://github.com/deepspeedai/DeepSpeed/pull/9312): fix AutoTP fake output strides for non-contiguous inputs
 - [openxla/xla #55641](https://github.com/openxla/xla/pull/55641): return nullopt for non-byte-aligned sub-byte dynamic slices in XLA:GPU
+- [flashinfer-ai/flashinfer #10790](https://github.com/flashinfer-ai/flashinfer/pull/10790): fingerprint `quantization_cute_dsl_utils` in SM107 `mm_mxfp8` cache key
 
-**Open upstream PRs (34 under review)**
+**Open upstream PRs (33 under review)**
 
-vLLM ×7 · FlashInfer ×5 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
+vLLM ×7 · FlashInfer ×4 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
 
-FlashInfer [#10790](https://github.com/flashinfer-ai/flashinfer/pull/10790) and [#10818](https://github.com/flashinfer-ai/flashinfer/pull/10818) are maintainer-approved and awaiting merge.
+FlashInfer [#10818](https://github.com/flashinfer-ai/flashinfer/pull/10818) is maintainer-approved and awaiting merge.
 
 **Peer review**
 
