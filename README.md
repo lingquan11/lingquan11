@@ -16,9 +16,9 @@
 - [ggml-org/llama.cpp #34276](https://github.com/ggml-org/llama.cpp/pull/34276): report allocated `n_ctx` as `context_length` in router `/v1/models`
 - [flashinfer-ai/flashinfer #10818](https://github.com/flashinfer-ai/flashinfer/pull/10818): promote large offsets to `int64` in cascade merge and persistent GEMM Triton kernels
 
-**Open upstream PRs (33 under review)**
+**Open upstream PRs (38 under review)**
 
-vLLM ×7 · FlashInfer ×4 · NVIDIA/cccl ×2 · ONNX Runtime ×2 · FlagGems ×2 · PyTorch AO ×2 · NVIDIA/TensorRT-LLM ×1 · NVIDIA/Megatron-LM ×1 · Triton ×2 · Apache TVM ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · XLA ×2 · OpenVINO ×1 · CuPy ×1 · gRPC ×1 · llama.cpp ×1 · Mooncake ×1
+vLLM ×5 · FlagGems ×4 · FlashInfer ×3 · Apache TVM ×3 · NVIDIA/cccl ×2 · llama.cpp ×2 · PyTorch ×2 · PyTorch AO ×2 · Triton ×2 · Liger-Kernel ×1 · LMDeploy ×1 · MLCommons Inference ×1 · NVIDIA/Megatron-LM ×1 · NVIDIA/TensorRT-LLM ×1 · ONNX Runtime ×1 · OpenVINO ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · ExecuTorch ×1 · CuPy ×1 · gRPC ×1 · Mooncake ×1
 
 
 **Peer review**
