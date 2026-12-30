@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2600&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&height=44&lines=AI+Infra+%C2%B7+CUDA+Kernel+Optimization;Open+Source+%C2%B7+NVIDIA%2Fcccl+%2F+SGLang+%2F+JAX+%2F+DeepSpeed;RoboMaster+3SE+%C2%B7+Embedded+Control;Gated+Plasticity+%C2%B7+Research+in+Progress" alt="AI Infra · CUDA Kernel Optimization / Open Source · NVIDIA/cccl / SGLang / JAX / DeepSpeed / RoboMaster 3SE · Embedded Control / Gated Plasticity · Research in Progress" />
 </p>
 
-### Open Source (as of 2026-12-22)
+### Open Source (as of 2026-12-30)
 
 **Merged upstream PRs**
 
@@ -15,11 +15,7 @@
 - [flashinfer-ai/flashinfer #10790](https://github.com/flashinfer-ai/flashinfer/pull/10790): fingerprint `quantization_cute_dsl_utils` in SM107 `mm_mxfp8` cache key
 - [ggml-org/llama.cpp #34276](https://github.com/ggml-org/llama.cpp/pull/34276): report allocated `n_ctx` as `context_length` in router `/v1/models`
 - [flashinfer-ai/flashinfer #10818](https://github.com/flashinfer-ai/flashinfer/pull/10818): promote large offsets to `int64` in cascade merge and persistent GEMM Triton kernels
-
-**Open upstream PRs (38 under review)**
-
-vLLM ×5 · FlagGems ×4 · FlashInfer ×3 · Apache TVM ×3 · NVIDIA/cccl ×2 · llama.cpp ×2 · PyTorch ×2 · PyTorch AO ×2 · Triton ×2 · Liger-Kernel ×1 · LMDeploy ×1 · MLCommons Inference ×1 · NVIDIA/Megatron-LM ×1 · NVIDIA/TensorRT-LLM ×1 · ONNX Runtime ×1 · OpenVINO ×1 · Apache TVM-TIRx ×1 · TileLang ×1 · ExecuTorch ×1 · CuPy ×1 · gRPC ×1 · Mooncake ×1
-
+- [flashinfer-ai/flashinfer #10926](https://github.com/flashinfer-ai/flashinfer/pull/10926): honor the global full-search switch in the `cutedsl_low_latency` budget
 
 **Peer review**
 
