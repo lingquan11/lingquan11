@@ -1,8 +1,8 @@
 # Hi, I'm Justin 👋
 
-I'm a first-year Electronic Information student at Southeast University in Nanjing, China. I'm learning CUDA and LLM inference by reading code, running small experiments, and contributing to the projects I use.
+I'm learning CUDA and LLM inference by reading code, running small experiments, and contributing to the projects I use.
 
-I also work on embedded control with RoboMaster 3SE. Someday I'd love to help design the chips that run these models.
+I'm also interested in embedded systems and chip design.
 
 ## Open source
 
